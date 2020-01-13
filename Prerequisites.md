@@ -1,4 +1,3 @@
-Prerequisites
 We assume that you
  - are on Windows and in the Baloise network
  - have an authenticating proxy installed and configured as [described here](https://baloise.github.io/open-source/docs/md/guides/practice.html#behind-a-proxy)
