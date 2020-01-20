@@ -25,6 +25,17 @@ So lets start offline.
 
 # Ignore
 
+1) Git takes a capital G :  `sed -i.bckp 's/git/Git/' hello.txt`
+1) `git status`
+1) `echo "/*.bckp" >>.gitignore`
+1) `git status`
+1) `git add .gitignore && git commit -m "ignoring backup files"`
+1) `git add . && git commit -m "Git takes a capital G"`
+
+⚡️ You can also use the .gitignore file to [check in an (almost) empty directory](https://stackoverflow.com/questions/115983/how-can-i-add-an-empty-directory-to-a-git-repository?page=1#932982).
+
+
+
 # Tag
 
 # Diff
