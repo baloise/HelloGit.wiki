@@ -5,3 +5,5 @@
 [Local Git](https://github.com/baloise/HelloGit/wiki/Local-Git)
 
 [Remote Git](https://github.com/baloise/HelloGit/wiki/Remote-Git)
+
+[:ambulance: Trouble shooting](https://github.com/baloise/HelloGit/wiki/Trouble-shooting)
