@@ -38,9 +38,31 @@ So lets start offline.
 
 # Tag
 
+1) `git tag v1.0.0`
+1) `git log`
+1) `git tag v1.0.0 head^`
+1) `git help tag`
+1) `git tag -f v1.0.0 head^`
+1) `git log`
+
 # Diff
+1) `git diff HEAD HEAD^`
+
+# Checkout
+
+1) `git checkout v1.0.0`
+1) `git log master`
+1) `git checkout master`
+1) `git log`
 
 # Branch
+
+1) `git checkout -b Bern'
+
+
+
+
+
 
 
 
