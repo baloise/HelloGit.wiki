@@ -41,3 +41,5 @@ make sure it [does not yet exist remotely](https://github.com/baloise/HelloGit/b
 1) :astonished: find some stats on the [github mirror](https://github.com/torvalds/linux) 
 
 or maybe `git clone https://github.com/wikimedia/mediawiki.git`
+
+this wiki is also a git repo: clone it! `git clone https://github.com/baloise/HelloGit.wiki.git`
