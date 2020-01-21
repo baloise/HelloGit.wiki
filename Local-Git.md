@@ -57,16 +57,15 @@ So lets start offline.
 
 # Branch
 
-1) `git checkout -b Bern`
-1) `gitk --all &`
-1) `echo "Bern is in Switzerland" >> bern.txt`
-1) `git add . && git commit -m "added Bern"`
-
-Switch branch and commit
-
-1) `git checkout master`
-1) `sed -i.bckp 's/world/world!/' hello.txt`
-1) `git add . && git commit -m "punctuation"`
+1) Create branch Bern with some content
+   1) `git checkout -b Bern`
+   1) `gitk --all &`
+   1) `echo "Bern is in Switzerland" >> bern.txt`
+   1) `git add . && git commit -m "added Bern"`
+1) Switch branch and commit
+   1) `git checkout master`
+   1) `sed -i.bckp 's/world/world!/' hello.txt`
+   1) `git add . && git commit -m "punctuation"`
 
 # Merge 
 
@@ -74,25 +73,18 @@ Switch branch and commit
 
 ## Merge conflict
 
-Prepare master
-
-1) `sed -i.bckp 's/Basel/Chur/' hello.txt`
-1) `git add . && git commit -m "Chur is it"`
-
-Prepare Bern
-
-1) `git checkout Bern`
-1) `sed -i.bckp 's/Basel/Zug/' hello.txt`
-1) `git add . && git commit -m "Zug is it"`
-
-Merge and solve conflict
-
-1) `git checkout master`
-1) `git merge -m "merge Bern into master" Bern`
-
-Fix hello.txt
-
-1) `git add . && git commit -m "merge conflict solved"`
+1) Prepare master
+   1) `sed -i.bckp 's/Basel/Chur/' hello.txt`
+   1) `git add . && git commit -m "Chur is it"`
+1) Prepare Bern
+   1) `git checkout Bern`
+   1) `sed -i.bckp 's/Basel/Zug/' hello.txt`
+   1) `git add . && git commit -m "Zug is it"`
+1) Merge and solve conflict
+   1) `git checkout master`
+   1) `git merge -m "merge Bern into master" Bern`
+   1) Fix hello.txt
+   1) `git add . && git commit -m "merge conflict solved"`
 
 
 
