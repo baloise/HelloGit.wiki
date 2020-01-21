@@ -37,5 +37,7 @@ make sure it [does not yet exist remotely](https://github.com/baloise/HelloGit/b
 # Clone
 
 1) `cd ..` (you should be in your git folder now)
-1) `git clone https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git` or `git clone https://github.com/wikimedia/mediawiki.git`
+1) `git clone https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git`
 1) :astonished: find some stats on the [github mirror](https://github.com/torvalds/linux) 
+
+or maybe `git clone https://github.com/wikimedia/mediawiki.git`
