@@ -1,0 +1,3 @@
+- cheat sheet [interactive](http://www.ndpsoftware.com/git-cheatsheet.html) and [to print](https://github.com/AlexZeitler/gitcheatsheet)
+- https://git-scm.com/book/
+- https://www.atlassian.com/git
