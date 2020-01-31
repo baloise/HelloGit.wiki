@@ -16,7 +16,7 @@ make sure it [does not yet exist remotely](https://github.com/baloise/HelloGit/b
 # Push
 
 1) `git push -u origin workshop`
-1) check out the [contents of your new branch online](https://github.com/baloise/HelloGit/tree/workshop)
+1) view the [contents of your new branch online](https://github.com/baloise/HelloGit/tree/workshop)
 
 # Fetch & Pull 
 
