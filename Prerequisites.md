@@ -8,7 +8,7 @@ cd dev
 mkdir git
 cd git
 ```
- - have an authenticating proxy installed and configured as [described here](https://baloise.github.io/open-source/docs/md/guides/practice.html#behind-a-proxy)
+ - have an authenticating proxy installed and configured as [described here](https://confluence.baloisenet.com/atlassian/x/hhj8d)
  - have [git bash](https://git-scm.com/downloads) installed and configured as follows
 ```
 git config --global user.name "Vorname Name"
