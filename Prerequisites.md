@@ -9,7 +9,7 @@ mkdir git
 cd git
 ```
  - have an authenticating proxy installed and configured as [described here](https://confluence.baloisenet.com/atlassian/x/hhj8d)
- - have [git bash](https://git-scm.com/downloads) installed and configured as follows
+ - have [git bash](https://git-scm.com/downloads) installed and configured as follows<br/>⚠️ replace "Vorname Name" and "vorname.name@baloise.ch" with your name and email
 ```
 git config --global user.name "Vorname Name"
 git config --global user.email "vorname.name@baloise.ch"
