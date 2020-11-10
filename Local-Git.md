@@ -83,7 +83,7 @@ So lets start offline.
 1) Merge and solve conflict
    1) `git checkout master`
    1) `git merge -m "merge Bern into master" Bern`
-   1) Fix hello.txt
+   1) Fix hello.txt manually with an editor
    1) `git add . && git commit -m "merge conflict solved"`
 
 
