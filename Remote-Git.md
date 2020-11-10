@@ -8,13 +8,13 @@
 
 # Create new branch
 
-let's assume its name is _workshop_
+let's assume its name is _workshop_ . You can also call it workshop-yourname if you are working through this tutorial with other people.
 make sure it [does not yet exist remotely](https://github.com/baloise/HelloGit/branches)
 
 1) `git checkout -b workshop`
 
 # Push
-
+If you called your branch anything else but workshop, make sure you select your own branch in the next step
 1) `git push -u origin workshop`
 1) view the [contents of your new branch online](https://github.com/baloise/HelloGit/tree/workshop)
 
