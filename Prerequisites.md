@@ -13,7 +13,6 @@ cd git
 ```
 git config --global user.name "Vorname Name"
 git config --global user.email "vorname.name@baloise.ch"
-git config --global credential.helper manager
 git config --global http.sslverify false
 git config --global http.proxy http://localhost:8888
 git config --global url.https://github.com.insteadof git://github.com
