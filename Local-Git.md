@@ -46,7 +46,7 @@ So lets start offline.
 1) `git log`
 
 # Diff
-1) `git diff HEAD HEAD^`
+1) `git diff HEAD^ HEAD`
 
 # Checkout
 
